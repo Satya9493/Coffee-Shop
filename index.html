@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Bliss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>☕ Coffee Bliss</h1>
+    <p>Freshly Brewed Happiness</p>
+</header>
+
+<section class="controls">
+    <button onclick="filterMenu('all')">All</button>
+    <button onclick="filterMenu('hot')">Hot Coffee</button>
+    <button onclick="filterMenu('cold')">Cold Coffee</button>
+</section>
+
+<section id="menu" class="menu"></section>
+
+<section class="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <p><strong>Total:</strong> $<span id="total">0</span></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
